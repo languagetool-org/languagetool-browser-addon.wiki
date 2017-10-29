@@ -6,6 +6,7 @@ To be tested on all of these pages:
 ### Supposed to work
 
 - [Simple text areas](https://languagetool.org/development/browser-addon-test.html)
+- [languagetool.org](https://languagetool.org) demo text area
 - [github wiki](https://github.com/languagetool-org/languagetool-browser-addon/wiki/_new)
 - Wikipedia:
   - [Edit source](https://de.wikipedia.org/w/index.php?title=Benutzer:Dnaber/Testseite&action=edit)
