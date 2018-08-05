@@ -12,6 +12,7 @@ To be tested on all of these pages:
   - [Edit source](https://de.wikipedia.org/w/index.php?title=Benutzer:Dnaber/Testseite&action=edit)
   - [Visual editor](https://de.wikipedia.org/w/index.php?title=Benutzer:Dnaber/Testseite&veaction=edit)
 - [upwork messages](https://www.upwork.com/messages/)
+- See https://github.com/languagetooler-gmbh/browser-add-on-rewrite/issues/5
 
 ### Known not to work 100%
 
